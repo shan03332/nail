@@ -1,0 +1,6 @@
+{
+  "name": "Sence Nail — 奶油簡約美甲預約",
+  "description": "Sence Nail 台北東區奶油極簡美甲工作室：作品集瀏覽、透明價目表、2027 年 1 月線上預約時刻與門市指引。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+@theme {
+  --color-light-primary: #715745;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #8B6F5C;
+  --color-light-on-primary-container: #FFFCFF;
+  --color-light-secondary: #755848;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FED8C3;
+  --color-light-on-secondary-container: #795C4C;
+  --color-light-tertiary: #655B4D;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #7E7365;
+  --color-light-on-tertiary-container: #FFFCFF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FDF9F3;
+  --color-light-on-background: #1C1C18;
+  --color-light-surface: #FDF9F3;
+  --color-light-surface-dim: #DDDAD4;
+  --color-light-surface-bright: #FDF9F3;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F7F3ED;
+  --color-light-surface-container: #F1EDE7;
+  --color-light-surface-container-high: #EBE8E2;
+  --color-light-surface-container-highest: #E6E2DC;
+  --color-light-on-surface: #1C1C18;
+  --color-light-surface-variant: #EFDFD7;
+  --color-light-on-surface-variant: #4F453E;
+  --color-light-outline: #81756D;
+  --color-light-outline-variant: #D3C4BB;
+  --color-light-inverse-surface: #31302D;
+  --color-light-inverse-on-surface: #F4F0EA;
+  --color-light-inverse-primary: #E2C0AA;
+
+  --font-display: "Cormorant", "Noto Sans TC", serif;
+  --font-headline: "Cormorant", "Noto Sans TC", serif;
+  --font-title: "Lato", "Noto Sans TC", sans-serif;
+  --font-body: "Lato", "Noto Sans TC", sans-serif;
+  --font-label: "Lato", "Noto Sans TC", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 32px;
+  --spacing-page-margin: 20px;
+}
+
+@layer base {
+  html {
+    background-color: #FDF9F3;
+    color: #1C1C18;
+    font-family: "Lato", "Noto Sans TC", sans-serif;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+}
+
+@layer utilities {
+  .organic-pebble {
+    border-radius: 56% 44% 52% 48% / 44% 54% 46% 56%;
+  }
+
+  .organic-blob-soft {
+    border-radius: 62% 38% 46% 54% / 48% 58% 42% 52%;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .text-display-lg-mobile {
+    font-size: 28px;
+    line-height: 34px;
+    letter-spacing: -0.25px;
+    font-weight: 600;
+  }
+
+  .text-display-lg {
+    font-size: 40px;
+    line-height: 48px;
+    letter-spacing: -0.5px;
+    font-weight: 600;
+  }
+
+  .text-headline-md {
+    font-size: 20px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    font-weight: 700;
+  }
+
+  .text-title-md {
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0px;
+    font-weight: 700;
+  }
+
+  .text-body-md {
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.1px;
+    font-weight: 400;
+  }
+
+  .text-label-lg {
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.2px;
+    font-weight: 700;
+  }
+
+  .text-label-sm {
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.3px;
+    font-weight: 700;
+  }
+
+  .text-mono-sm {
+    font-size: 13px;
+    line-height: 18px;
+    letter-spacing: 0px;
+    font-weight: 500;
+  }
+}

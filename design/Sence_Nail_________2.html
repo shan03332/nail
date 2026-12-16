@@ -1,0 +1,409 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>服務價目表 — Sence Nail</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="85037d58be9906f1===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#715745',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#8B6F5C',
+        'light-on-primary-container': '#FFFCFF',
+        'light-secondary': '#755848',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FED8C3',
+        'light-on-secondary-container': '#795C4C',
+        'light-tertiary': '#655B4D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#7E7365',
+        'light-on-tertiary-container': '#FFFCFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F3',
+        'light-on-background': '#1C1C18',
+        'light-surface': '#FDF9F3',
+        'light-surface-dim': '#DDDAD4',
+        'light-surface-bright': '#FDF9F3',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3ED',
+        'light-surface-container': '#F1EDE7',
+        'light-surface-container-high': '#EBE8E2',
+        'light-surface-container-highest': '#E6E2DC',
+        'light-on-surface': '#1C1C18',
+        'light-surface-variant': '#EFDFD7',
+        'light-on-surface-variant': '#4F453E',
+        'light-outline': '#81756D',
+        'light-outline-variant': '#D3C4BB',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F4F0EA',
+        'light-inverse-primary': '#E2C0AA',
+        'dark-primary': '#E2C0AA',
+        'dark-on-primary': '#412C1C',
+        'dark-primary-container': '#8B6F5C',
+        'dark-on-primary-container': '#FFFCFF',
+        'dark-secondary': '#E4BFAB',
+        'dark-on-secondary': '#422B1D',
+        'dark-secondary-container': '#5B4132',
+        'dark-on-secondary-container': '#D1AE9A',
+        'dark-tertiary': '#D2C4B4',
+        'dark-on-tertiary': '#372F23',
+        'dark-tertiary-container': '#7E7365',
+        'dark-on-tertiary-container': '#FFFCFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141310',
+        'dark-on-background': '#E6E2DC',
+        'dark-surface': '#141310',
+        'dark-surface-dim': '#141310',
+        'dark-surface-bright': '#3A3935',
+        'dark-surface-container-lowest': '#0F0E0B',
+        'dark-surface-container-low': '#1C1C18',
+        'dark-surface-container': '#20201C',
+        'dark-surface-container-high': '#2B2A26',
+        'dark-surface-container-highest': '#363531',
+        'dark-on-surface': '#E6E2DC',
+        'dark-surface-variant': '#4F453E',
+        'dark-on-surface-variant': '#D3C4BB',
+        'dark-outline': '#9B8E86',
+        'dark-outline-variant': '#4F453E',
+        'dark-inverse-surface': '#E6E2DC',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#735947',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant"', 'sans-serif'],
+        'headline': ['"Cormorant"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '260ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500&amp;family=Lato:wght@400;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-screen bg-light-surface text-light-on-surface flex flex-col max-w-md mx-auto pb-28">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between">
+      <!-- COMPONENT: button-icon -->
+      <a href="../directory/StudioDirectory.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="返回服務目錄" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-title-md">arrow_back</span>
+      </a>
+
+      <h1 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">服務價目表</h1>
+
+      <span class="font-headline italic text-title-md text-light-primary" data-design-text-token="title-md">Sence Nail</span>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Page Intro -->
+      <section class="flex flex-col gap-gutter-xs">
+        <!-- COMPONENT: typography-display -->
+        <h2 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-light-on-surface">透明價目一覽</h2>
+
+        <!-- COMPONENT: typography-body -->
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          凝膠造型皆含基礎甘皮修護與單指微建構，提供無壓力的純粹美甲體驗
+        </p>
+      </section>
+
+      <!-- Category Filter Chips -->
+      <section aria-label="價目分類篩選">
+        <div class="flex items-center gap-gutter-sm overflow-x-auto no-scrollbar">
+          <!-- COMPONENT: chip-filter-selected -->
+          <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" data-group="all" aria-pressed="true" type="button" class="price-chip shrink-0 inline-flex items-center rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm font-label text-label-sm transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-sm">全部項目</span>
+          </button>
+
+          <!-- COMPONENT: chip-action -->
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" data-group="gel" aria-pressed="false" type="button" class="price-chip shrink-0 inline-flex items-center rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant px-gutter-lg py-gutter-sm font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+            <span data-design-text-token="label-sm">凝膠造型</span>
+          </button>
+
+          <!-- COMPONENT: chip-action -->
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" data-group="repair" aria-pressed="false" type="button" class="price-chip shrink-0 inline-flex items-center rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant px-gutter-lg py-gutter-sm font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+            <span data-design-text-token="label-sm">延甲與補甲</span>
+          </button>
+
+          <!-- COMPONENT: chip-action -->
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" data-group="care" aria-pressed="false" type="button" class="price-chip shrink-0 inline-flex items-center rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant px-gutter-lg py-gutter-sm font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+            <span data-design-text-token="label-sm">保養與卸甲</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Section 1: 凝膠造型 -->
+      <section data-section="gel" class="price-section flex flex-col gap-gutter-md">
+        <div class="flex items-baseline justify-between">
+          <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">凝膠造型</h3>
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">含基礎保養・建構</span>
+        </div>
+
+        <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant divide-y divide-light-outline-variant">
+          <div class="p-gutter-lg flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">單色凝膠</span>
+                <span class="inline-flex items-center rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs font-label text-label-sm" data-design-text-token="label-sm">人氣經典</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                約 60 分鐘 · 可選奶油透色或絲絨霧面
+              </p>
+            </div>
+            <span class="font-mono text-mono-sm text-light-primary tabular-nums shrink-0" data-design-text-token="mono-sm">NT$ 1,280</span>
+          </div>
+
+          <div class="p-gutter-lg flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">貓眼凝膠</span>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                約 75 分鐘 · 絲絨磁粉／晶石貓眼任選
+              </p>
+            </div>
+            <span class="font-mono text-mono-sm text-light-primary tabular-nums shrink-0" data-design-text-token="mono-sm">NT$ 1,550</span>
+          </div>
+
+          <div class="p-gutter-lg flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">鏡面極光</span>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                約 75 分鐘 · 香檳金／古銅／極光粉
+              </p>
+            </div>
+            <span class="font-mono text-mono-sm text-light-primary tabular-nums shrink-0" data-design-text-token="mono-sm">NT$ 1,620</span>
+          </div>
+
+          <div class="p-gutter-lg flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">自由設計</span>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                約 100 分鐘 · 手繪暈染與飾品客製
+              </p>
+            </div>
+            <span class="font-mono text-mono-sm text-light-primary tabular-nums shrink-0" data-design-text-token="mono-sm">NT$ 1,880 起</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: 延甲與補甲 -->
+      <section data-section="repair" class="price-section flex flex-col gap-gutter-md">
+        <div class="flex items-baseline justify-between">
+          <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">延甲與補甲</h3>
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">輕薄自然弧度</span>
+        </div>
+
+        <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant divide-y divide-light-outline-variant">
+          <div class="p-gutter-lg flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">全手延甲</span>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                約 60 分鐘 · 十指輕薄凝膠延長塑型
+              </p>
+            </div>
+            <span class="font-mono text-mono-sm text-light-primary tabular-nums shrink-0" data-design-text-token="mono-sm">NT$ 1,200</span>
+          </div>
+
+          <div class="p-gutter-lg flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">單指延甲</span>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                約 15 分鐘 · 針對短甲單指調整一致長度
+              </p>
+            </div>
+            <span class="font-mono text-mono-sm text-light-primary tabular-nums shrink-0" data-design-text-token="mono-sm">NT$ 150 / 指</span>
+          </div>
+
+          <div class="p-gutter-lg flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">斷甲補甲</span>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                約 10 分鐘 · 真甲裂痕修護與加固
+              </p>
+            </div>
+            <span class="font-mono text-mono-sm text-light-primary tabular-nums shrink-0" data-design-text-token="mono-sm">NT$ 120 / 指</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: 基礎保養與卸甲 -->
+      <section data-section="care" class="price-section flex flex-col gap-gutter-md">
+        <div class="flex items-baseline justify-between">
+          <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">基礎保養與卸甲</h3>
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">溫和不傷甲面</span>
+        </div>
+
+        <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant divide-y divide-light-outline-variant">
+          <div class="p-gutter-lg flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">手部基礎保養</span>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                約 40 分鐘 · 修型、甘皮護理與指緣滋潤
+              </p>
+            </div>
+            <span class="font-mono text-mono-sm text-light-primary tabular-nums shrink-0" data-design-text-token="mono-sm">NT$ 650</span>
+          </div>
+
+          <div class="p-gutter-lg flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">足部深層保養</span>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                約 50 分鐘 · 溫水足浴、去角質與保濕
+              </p>
+            </div>
+            <span class="font-mono text-mono-sm text-light-primary tabular-nums shrink-0" data-design-text-token="mono-sm">NT$ 950</span>
+          </div>
+
+          <div class="p-gutter-lg flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">本店卸甲續作</span>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                約 25 分鐘 · 搭配當次凝膠造型優惠價
+              </p>
+            </div>
+            <span class="font-mono text-mono-sm text-light-primary tabular-nums shrink-0" data-design-text-token="mono-sm">NT$ 300</span>
+          </div>
+
+          <div class="p-gutter-lg flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">純卸甲含保養</span>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                約 40 分鐘 · 他店卸甲續作 NT$ 450
+              </p>
+            </div>
+            <span class="font-mono text-mono-sm text-light-primary tabular-nums shrink-0" data-design-text-token="mono-sm">NT$ 600</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Studio Notice -->
+      <section class="rounded-xl bg-light-surface-variant border border-light-outline-variant p-gutter-lg flex items-start gap-gutter-md">
+        <span class="material-symbols-outlined text-title-md text-light-primary shrink-0">info</span>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          所有凝膠項目皆享 7 日內非人為因素脫落免費補甲保固；自由設計款式歡迎於預約時提前傳圖報價。
+        </p>
+      </section>
+
+    </main>
+
+    <!-- Sticky Bottom CTA -->
+    <footer class="fixed bottom-0 inset-x-0 z-30 bg-light-surface-container-low border-t border-light-outline-variant max-w-md mx-auto">
+      <div class="px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <div class="flex flex-col">
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">挑選喜愛風格與時段</span>
+          <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">NT$ 650 起</span>
+        </div>
+        <!-- COMPONENT: button-primary -->
+        <a href="../artists/SelectArtist.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-xl py-gutter-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+          <span data-design-text-token="label-lg">選擇美甲師預約</span>
+        </a>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    const priceChips = document.querySelectorAll('.price-chip');
+    const priceSections = document.querySelectorAll('.price-section');
+
+    priceChips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        const selected = chip.getAttribute('data-group');
+
+        priceChips.forEach(c => {
+          const isCurrent = c === chip;
+          c.setAttribute('aria-pressed', isCurrent ? 'true' : 'false');
+          if (isCurrent) {
+            c.classList.remove('bg-light-surface-container-low', 'border', 'border-light-outline-variant', 'text-light-on-surface-variant');
+            c.classList.add('bg-light-primary', 'text-light-on-primary');
+          } else {
+            c.classList.remove('bg-light-primary', 'text-light-on-primary');
+            c.classList.add('bg-light-surface-container-low', 'border', 'border-light-outline-variant', 'text-light-on-surface-variant');
+          }
+        });
+
+        priceSections.forEach(sec => {
+          const group = sec.getAttribute('data-section');
+          if (selected === 'all' || group === selected) {
+            sec.classList.remove('hidden');
+          } else {
+            sec.classList.add('hidden');
+          }
+        });
+      });
+    });
+  </script>
+
+
+</body></html>
