@@ -76,8 +76,9 @@ export interface BookingRecord {
   createdAt: string;
 }
 
-export const COVER_HERO_IMAGE =
-  'https://lh3.googleusercontent.com/aida/ALJJyrAwlICUgSMqfSsva2Uy0jqxm53OIl6Z3_kT3XdrAQe8tQgm-AaAt5rTVln8KejlH5xkbIAlHp1-a3CN9C4HF4XjMgEz023tDwbneOsj7bK6Dd7r8iVBRau-SvmvIt1wtMQT6HSuDScrdRkHzn92Fl9B_HQ8d7hqSIsVo3oTRce9mjW6kU_3x43j_uYGdi-aAjdfwmJTwXXYUhb78EIIxRFI30MKwr9X0cUww7CK36FeIe6FHSIPdSgO';
+const img = (file: string) => `${import.meta.env.BASE_URL}images/${file}`;
+
+export const COVER_HERO_IMAGE = img('cover-hero.jpg');
 
 export const ARTISTS: ArtistProfile[] = [
   {
@@ -97,10 +98,8 @@ export const ARTISTS: ArtistProfile[] = [
     signatureLabel: '單色 · 微法式',
     startingPrice: '單色 NT$ 1,280 起',
     footerSummary: '單色凝膠 · 含基礎保養',
-    avatar:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCCJo56M6F_tIAUQ1KpXpKmyoA9KFPxhXsCpFOMQGFCFTJHKgKo4wkp-Wjz95KlpT4Yf7XbILiIOtQRfFuCamih1Znt4l1f890foOBCRG012sGj8dDDfyQtvC4F6z8snZPzYTIkM4HuL6La39W_O4D6ohO3AyFWkDz7_5vkk9EgJme8dz7AVbgAlUDzTwYTczU8wgX0eHcEc14cgJ_jbcNkrpUfgiOpfImLNpzsVCRDUtUc9ao',
-    featuredImage:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDShzDmrNFqqdsjPRbRIrgT6r9_qnA3KYxDVB3TOUkamsiBKn9Au9EPY9kyLnyZhHyXsEMXb6r0CkiCKXHrcZFeNjgJvyGq4nzcJ3AnoEp8t-TrI_k1lMcE_eL3JQt0nAxXqMpWFi2T6m6b1-Tm1BpWfkG7krNZ-d5dvFoZRYzPzTqG2zJMQdQdhFB4eGCyJCzu8C13EobC_lS4J5vJRAYjyB2uknF2Q1h-XcJsm_uvveoFj6pkeg',
+    avatar: img('claire-1.jpg'),
+    featuredImage: img('claire-1.jpg'),
     filterTabs: [
       { key: 'all', label: '全部作品 (6)' },
       { key: 'solid', label: '單色透感' },
@@ -116,8 +115,7 @@ export const ARTISTS: ArtistProfile[] = [
         priceNum: 1280,
         category: 'solid',
         categoryLabel: '單色透感',
-        image:
-          'https://lh3.googleusercontent.com/aida/ALJJyrDShzDmrNFqqdsjPRbRIrgT6r9_qnA3KYxDVB3TOUkamsiBKn9Au9EPY9kyLnyZhHyXsEMXb6r0CkiCKXHrcZFeNjgJvyGq4nzcJ3AnoEp8t-TrI_k1lMcE_eL3JQt0nAxXqMpWFi2T6m6b1-Tm1BpWfkG7krNZ-d5dvFoZRYzPzTqG2zJMQdQdhFB4eGCyJCzu8C13EobC_lS4J5vJRAYjyB2uknF2Q1h-XcJsm_uvveoFj6pkeg',
+        image: img('claire-1.jpg'),
         alt: '奶霜燕麥單色凝膠',
       },
       {
@@ -128,8 +126,7 @@ export const ARTISTS: ArtistProfile[] = [
         priceNum: 1480,
         category: 'french',
         categoryLabel: '微法式',
-        image:
-          'https://lh3.googleusercontent.com/aida/ALJJyrByGlhCLz8reLBycvRr_WgwqU0nLd6rWg5lK7oe0tqbpu2MDA3WCB0iRTbFjlaj3yhqFFIV198jTDcnmFLYbbZ8enP32MnKQaOhc5pbuMB_9FOF401HRXQ0wq85IHg8eNV0atuStfrbeSPbh_B81MpxkpDlRzIdmeCGQ6CHjgtrosK3NAdjiV4OAv2yiXJbdsEO1100-UMUiuxjASnIngVNL8FvEgdkREFz0PnUHqADvyG1lkMK6-wHBg',
+        image: img('claire-2.jpg'),
         alt: '極簡象牙微法式',
       },
       {
@@ -140,8 +137,7 @@ export const ARTISTS: ArtistProfile[] = [
         priceNum: 1320,
         category: 'solid',
         categoryLabel: '單色透感',
-        image:
-          'https://lh3.googleusercontent.com/aida/ALJJyrDpIWbyvXh29VjykQZYvile6sEnJUAjwXuuQjUzG7CryStO-Sdp6V4IYqeq_WaIS1HyoeDQYULDgZl26ZdVS-w3DRNuE5wAZWbBU8u0_lIGO8ywO___FEH27BerSp9e_bT5uloy5iZyZBQWltUgznOTbg7qdnMAmA648V5A5bk8p9HI1rde4ljPNggHfg9lo_6K1k_fJQsTaEayOI5qGlnqh8nSd3eAmMASgtuWOI6lLgvrM2a4wYi9',
+        image: img('mina-1.jpg'),
         alt: '透感蜜桃糖漿裸',
       },
       {
@@ -152,8 +148,7 @@ export const ARTISTS: ArtistProfile[] = [
         priceNum: 1580,
         category: 'accent',
         categoryLabel: '極簡點綴',
-        image:
-          'https://lh3.googleusercontent.com/aida/ALJJyrAc6rpNoC0i3-HE-FXSUUHabc4JaTv7y1rTvnHMohX5uj5droMAKti25CoO76rAIWfxjsvNi9kc9OAX2MMkNjKdBlboSEypxiQVEUjC7ju92pt-HYCtowIyY99qNsOUyALUfsDrTLOPuU2gV9DCGKQx7ZZxyC5HhfSgFRlv0i80ek9hzo1FHlUDcPk2LRbUzz_AB6mrsohacFg9BYPoEIhQHhK82gzW4dUuYbqMMPU_XYGWwPFlKIv4',
+        image: img('cover-hero.jpg'),
         alt: '奶油珍珠點綴',
       },
       {
@@ -164,8 +159,7 @@ export const ARTISTS: ArtistProfile[] = [
         priceNum: 1650,
         category: 'accent',
         categoryLabel: '極簡點綴',
-        image:
-          'https://lh3.googleusercontent.com/aida/ALJJyrAMKFJQFtItevNuKsIUgGROBHgQevLliH4HtTqfb5T3u9mRlf1qQ5hKb_cjWvbOMlGjOfrjImNUljTy5k1vLlJdxbBBGnH5XVhR2d5VWzilMertEfzjYoJzbhoAOe55j1_i2LlNCfjw4Koj7Ml8p03YLxyxcDY7Y5mFiGMjAvdn59CptQ3HUG_59VPtFikLLkKbqI1Wyp5gQndkK0_68BNtV-ljH4lcdp1MJoOmf13FIY8NndahgfRX7MPf',
+        image: img('yuna-1.jpg'),
         alt: '燕麥拿鐵水彩暈染',
       },
       {
@@ -176,8 +170,7 @@ export const ARTISTS: ArtistProfile[] = [
         priceNum: 1350,
         category: 'solid',
         categoryLabel: '單色透感',
-        image:
-          'https://lh3.googleusercontent.com/aida/ALJJyrCG2S88rU5zCcuHK6oSqSJwSlCCRxlcGcgK3DJFj25jR6ot4LwmNghS_VG9lyK4fRPVYwm4hozrTMCSTJHRzQMqrO6UB3b8yYMD-G_FeH-nIkwi3gjtKuvMNu2jggn7VhmdiQYhaFOpL1FPQSNJw1tBqm5jmABvgpQDQvKHRHLM_qMn90N4Ec-IIwBAzYpCB2wKhnWDn-ODNxQBSEY87l6wtgLanskX5VgAnW5DwrwqhayQbRABqg',
+        image: img('yuna-6.jpg'),
         alt: '柔霧暖沙單色',
       },
     ],
@@ -198,10 +191,8 @@ export const ARTISTS: ArtistProfile[] = [
     signatureLabel: '糖漿 · 腮紅暈染',
     startingPrice: '暈染 NT$ 1,480 起',
     footerSummary: '日系暈染 · 含基礎保養',
-    avatar:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDzgUakH2nscaZ9eMj7YYQ4Fg-9WuuXQt3Zx4uffPRy-_LV4YrEre9YAaF87Kr4L8VLXqdpGZ3uyX5R3As-9x2MChCuv-R9_DBbjCCNdWmwTBZmEUfq4cj0Pc6kEm0gncxg7bMdhe7rkERv2SQKvot--qvwcV51EGOGdWq_tIJyV5hqW6_1FOZnduJ4qJFsNN4dXGwpM9YymdyHx_qQVx2AxbJ0y62KfNMwYXWVnEBtdCrI',
-    featuredImage:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBJIknn2y4N940PV0rsmohOUD1nNzedwkwna2OxYIldT44-AHsQsfSfy-BV3PrvaXtPDCUVQDMCPzhJGVh7gjRkIXotN7gWPpRdw8oLv2VqYfAABAqJqiKqC4oU1wuFD3HNCRgOCps_4_s8DJt-Q-gfEAXx2c3rKEE_KITG3UaIyfxY61UFo3N2DbkLWmAjEktLhJLLaeGzCSUmdTyGyaOURRIYhejldybVmXA9gow-6va5DvWB',
+    avatar: img('mina-1.jpg'),
+    featuredImage: img('mina-1.jpg'),
     filterTabs: [
       { key: 'all', label: '全部作品 (6)' },
       { key: 'syrup', label: '糖漿透色' },
@@ -217,8 +208,7 @@ export const ARTISTS: ArtistProfile[] = [
         priceNum: 1480,
         category: 'syrup',
         categoryLabel: '糖漿透色',
-        image:
-          'https://lh3.googleusercontent.com/aida/ALJJyrBJIknn2y4N940PV0rsmohOUD1nNzedwkwna2OxYIldT44-AHsQsfSfy-BV3PrvaXtPDCUVQDMCPzhJGVh7gjRkIXotN7gWPpRdw8oLv2VqYfAABAqJqiKqC4oU1wuFD3HNCRgOCps_4_s8DJt-Q-gfEAXx2c3rKEE_KITG3UaIyfxY61UFo3N2DbkLWmAjEktLhJLLaeGzCSUmdTyGyaOURRIYhejldybVmXA9gow-6va5DvWB',
+        image: img('mina-1.jpg'),
         alt: '蜜桃琥珀光暈',
       },
       {
@@ -229,8 +219,7 @@ export const ARTISTS: ArtistProfile[] = [
         priceNum: 1520,
         category: 'syrup',
         categoryLabel: '糖漿透色',
-        image:
-          'https://lh3.googleusercontent.com/aida/ALJJyrA1kHatbFvN9zdwg26yMlhLrI19gEmavjlsJbQeLaBV3qhIjldjX3VF4N_W0V0lBUduP9Z_iDd-jXDvu9qMTb2E2z054Q0tFVYlTH4ThAmWcprJpzN5j5U50qyQWPWpEqRddy2Qlj6PxoeXOKkXro-jMx_nLO9wxbDaAFxEUdbCYuDfH3R2gPE7mjl47DF8xDhWbYpnmo6QUeN4xhxvErzWUX994qPNUMJJVg8z4bKQq4rHNNs4Dfq7LmfbOQ',
+        image: img('mina-2.jpg'),
         alt: '日系腮紅漸層',
       },
       {
@@ -241,8 +230,7 @@ export const ARTISTS: ArtistProfile[] = [
         priceNum: 1680,
         category: 'marbling',
         categoryLabel: '水彩暈染',
-        image:
-          'https://lh3.googleusercontent.com/aida/ALJJyrCJxleNrP_m-epUn6lh6Hl03vvxXoLrqVeAmohbjbWbVr_2ue6HEgfYWEm-97FwgKmv3lp3PKDgBCwF0YoSGs_dzDr8KcwePUDHVqygdODSRO7PqKn3m0f5jjltLhNDCJfiqipfcLlZBV7gqZJwZUeiBN-Ob23DsZID7uGOU6GEUAerl-9Z-LIuqO2Wewcy2Z0u5L2hM7zU4N7qY6SMHHWwjcE07DMk2bD3dtblIOoWUH2wdUyR',
+        image: img('yuna-3.jpg'),
         alt: '蜂蜜琥珀流沙',
       },
       {
@@ -253,8 +241,7 @@ export const ARTISTS: ArtistProfile[] = [
         priceNum: 1580,
         category: 'shell',
         categoryLabel: '貝殼光澤',
-        image:
-          'https://lh3.googleusercontent.com/aida/ALJJyrAtIOKYXApcfgD6HgnW79iDSE5DhUrexf4lN4YtZpWxm-8mGqfdMokBLcTD00gACJUtjtQx1VsORHDrpoX2Bk1U_FNZ70-kKmClXINwXcwV2VSQ6lUt2cmsIofjY8VYovM_Lb1_K-eYEO2DiK34QZnnKvsHv7kwtUhrYQL1DRqOYE_XykgDY7R-4SAvFhIwewsUcGZu89anz1_E4znusq4kx3j0ReykciA047qryffEFXrhpaaoag',
+        image: img('claire-1.jpg'),
         alt: '燕麥奶碎貝殼',
       },
       {
@@ -265,8 +252,7 @@ export const ARTISTS: ArtistProfile[] = [
         priceNum: 1650,
         category: 'marbling',
         categoryLabel: '水彩暈染',
-        image:
-          'https://lh3.googleusercontent.com/aida/ALJJyrCifT2mCnAJ1uEd3NHMlcRljjhYGphHogW0zI9nSilGlQ606CA5o4Lt9XjcxVFCm5St-VFR1b9ZQZ4dS01j2fzKRVFSKU-j9wc09lCDm4x4GznfOZZUBMsWhpyStR2S67QwNWGqJeac2p1sQx78OJ89bswIs9-THpI_TLdYbxVewMXhriFj0bQrqhiwn8kNFtRHnsNxDxJmylJ1idh5wSmmF8jtysLj02x0P6n9UQBUz1avPdyd4skl',
+        image: img('yuna-6.jpg'),
         alt: '日系水墨煙嵐',
       },
       {
@@ -277,8 +263,7 @@ export const ARTISTS: ArtistProfile[] = [
         priceNum: 1380,
         category: 'syrup',
         categoryLabel: '糖漿透色',
-        image:
-          'https://lh3.googleusercontent.com/aida/ALJJyrCEDFD4ID4nISM-_f3StdLtxn8SMu2gZajsBC3j6Gmx-N0m5Qby4RObWPJ6KLQ1dyMBbuCeFThAixKssD0QVTBFyMvhSUS-cvxh7NANYp05h01onwu60KzuYgl0P3cZAZKn1rkBkJuSMTuBuDxiMBL-LaqmI8NCwPc1l9zCJ7UqWpCi3PWxEEDfj0BqFOL8Xem0wPJoglCbvM8N2pXdwn1bg-8uzNKfaOL5W_3VrLdKs9yQ53vZY3PYIDY',
+        image: img('cover-hero.jpg'),
         alt: '玫瑰烏龍糖漿',
       },
     ],
@@ -299,10 +284,8 @@ export const ARTISTS: ArtistProfile[] = [
     signatureLabel: '絲絨貓眼 · 金屬法式',
     startingPrice: '貓眼 NT$ 1,550 起',
     footerSummary: '復古貓眼 · 含基礎保養',
-    avatar:
-      'https://lh3.googleusercontent.com/aida/ALJJyrD-uUmcbl65mVbZWEA5NQQg0wDmY6-GrwyLKo4w2a1u_ti7HqJoRbkl1IULnWj2Ln3iPlbYZEQJ9A624iy3RBLbCXLf4JrRmmgvgbXQDhuez525qWJTmKcxmLyjK4lttFfCAp9WNCmMzHh-FC-dfFd5sl6Jy_LrUU3lOeRZglj5u1jCTqAoaS895phW8B6-ApjNFxYuncUjnzMaFjYBRGld_o4ymsRIZuRbKs4Rz3E1LWI',
-    featuredImage:
-      'https://lh3.googleusercontent.com/aida/ALJJyrA61RXP4fyhc7nmxaAbqCDEoWS3_2GSFOs8YHsZAe3OOl9Dn_CGVrSwIqTt4fbQiqCWn0UK3YLujRnRyhv2-XBJR6PFDgxLgsj9Hej7pUBHkDAOYR_-wdbjdz3lwQubrqrzwKqBHA2WAufJ_5zgfBtD4ep0EuVcM0uqhn4U1MjATOTzpb7K8vgod67QqzH1DgNtJH8bFCo7gMcKewiT19SMwNfw7qM8f2JccCbPe3sr28er0CUwaySs',
+    avatar: img('yuna-1.jpg'),
+    featuredImage: img('yuna-1.jpg'),
     filterTabs: [
       { key: 'all', label: '全部作品 (6)' },
       { key: 'cateye', label: '絲絨貓眼' },
@@ -318,8 +301,7 @@ export const ARTISTS: ArtistProfile[] = [
         priceNum: 1550,
         category: 'cateye',
         categoryLabel: '絲絨貓眼',
-        image:
-          'https://lh3.googleusercontent.com/aida/ALJJyrA61RXP4fyhc7nmxaAbqCDEoWS3_2GSFOs8YHsZAe3OOl9Dn_CGVrSwIqTt4fbQiqCWn0UK3YLujRnRyhv2-XBJR6PFDgxLgsj9Hej7pUBHkDAOYR_-wdbjdz3lwQubrqrzwKqBHA2WAufJ_5zgfBtD4ep0EuVcM0uqhn4U1MjATOTzpb7K8vgod67QqzH1DgNtJH8bFCo7gMcKewiT19SMwNfw7qM8f2JccCbPe3sr28er0CUwaySs',
+        image: img('yuna-1.jpg'),
         alt: '香檳金絲絨貓眼',
       },
       {
@@ -330,8 +312,7 @@ export const ARTISTS: ArtistProfile[] = [
         priceNum: 1580,
         category: 'metallic',
         categoryLabel: '金屬法式',
-        image:
-          'https://lh3.googleusercontent.com/aida/ALJJyrC8K5Xds107gp6rEqZjJPXY4rGJKQZyqxCBZBEyPsyrfEScO-1gLl6uU-bgTl8VpLI_H7EjDAVDhyZIDe6rYMHMsqnkhsKthvCBhywci940icj2PXUd5RQlJAa6TxVQiWI6j4L9W4-tBp2GFoa5ak7cFea79ALAkeNCutMHbgk0WkJbsYt5IfhlUsgXjQcoOJpy2i88VcaNEt1Jhj5tGk-MPwvJnlVC2P8030jqZD_wa9uS3C0nCCd1q8HP9CGDyA',
+        image: img('yuna-2.jpg'),
         alt: '古銅金微法式',
       },
       {
@@ -342,8 +323,7 @@ export const ARTISTS: ArtistProfile[] = [
         priceNum: 1550,
         category: 'cateye',
         categoryLabel: '絲絨貓眼',
-        image:
-          'https://lh3.googleusercontent.com/aida/ALJJyrA7Kh2c9_cEfGsoocZhq8KZuPjxZurk5xVuMVPeHkdsgqauxM7ACzLN922C0yzOiB7y-b9ysaqG_Zm2esxpHuwMCEEPu_IpuZUPodDswn4dFUNGJRC1Kf9OW_EqREBY-JNYvc4o6Zcmc7UGDmG78vjX62GsU8cPipyQXjvXeWnXaQ6W1SjjMV361dnLVgEaee0dULAQ50Ipo7X0CjPiPWT_c4426QuOZc39vUSUFO2TodVci2hQyFefy84XrYl1',
+        image: img('yuna-3.jpg'),
         alt: '濃郁摩卡絲絨',
       },
       {
@@ -354,8 +334,7 @@ export const ARTISTS: ArtistProfile[] = [
         priceNum: 1780,
         category: 'vintage',
         categoryLabel: '復古玳瑁',
-        image:
-          'https://lh3.googleusercontent.com/aida/ALJJyrBcu5M0aSl1mKb81DUqSCdA6rK346Wsf3aWkolnfjH_sugA-aU5RoCOEEM7mLrNRZ1IXjDHFEOvOCtcD2jIXi8XkLwwGjDTmwrzyOWRU-f-BB3S8iIREVOL1mkrArjxClk2NRwNyXlR8WJr6OUMTNUUaZRZHGv0S6KFvwJcWVuSj1wVfn5PYNCNYg93GY0mu5E6hwpDkH_cmfqRLAovzF1-IobEtm2xawy9Icql7hQ3NvQo-VbOqWgfGpI',
+        image: img('mina-1.jpg'),
         alt: '復古琥珀玳瑁',
       },
       {
@@ -366,8 +345,7 @@ export const ARTISTS: ArtistProfile[] = [
         priceNum: 1650,
         category: 'metallic',
         categoryLabel: '金屬法式',
-        image:
-          'https://lh3.googleusercontent.com/aida/ALJJyrDf55d2P7BYOMAghgQrtzkCZaz5s-z-m6CsJFF6OzuvioLK9kzFyDaDjl79UnX0tHilane8jFDi61Q4-z0vZ_NPkDvPGgYbgJCP1AWcDc1AwI5LzjQ7pFt9iFkyR-N0fGe6gP66i4LeePwA5RUbDL_XVd5A8e3eJ0TQzfJWCj6VUBRhHez2ApyFRE0ySZaU6h-LV7xtxDs8OpvYsT7VBPICAOtBgPaiG1tFYGefvyhaQTQI1tenTmvaUcvX1BiLyLc',
+        image: img('claire-2.jpg'),
         alt: '立體香檳金線條',
       },
       {
@@ -378,8 +356,7 @@ export const ARTISTS: ArtistProfile[] = [
         priceNum: 1550,
         category: 'cateye',
         categoryLabel: '絲絨貓眼',
-        image:
-          'https://lh3.googleusercontent.com/aida/ALJJyrDZRTNjuABlIxGPp7EeDy_8EFevepUsfJxJ2saDEvOuEnfCR8pCZDfMk7T2GcnxB-jmzk2HmLHkcky_Qsm_1AbeY25KID97KoNnSbNaPEx28vwgzo1JC--tza2vORslyWdlvdf-1s-TEVVrQ0K2aFUUcgfZRQyJl9vNg9gDyFvhAJ6I9NXcqmNuLG-2yfZKFnIiHIS7v7WT_0rziOOGJN480vob5ptUAA5ejT_6OLXSTbakX4W-jC4mZ3k9',
+        image: img('yuna-6.jpg'),
         alt: '冷調橄欖絲絨貓眼',
       },
     ],
